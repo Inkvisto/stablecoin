@@ -1,0 +1,17 @@
+---
+profiles:
+  testnet:
+    network: Testnet
+    private_key: ed25519-priv-0xc37f370d5ef579b2bc33a41454b48c625f9c2378cc33842c2b9babae70f28881
+    public_key: ed25519-pub-0xaca10140e510abff367269eae9e232ffeef48edd4fdd38c6b1f68c9fe8b4ea1e
+    account: c7d96b57061f225bf44cb47ade622afc7eda263379fae9319b88e0052f114833
+    rest_url: "https://testnet.cedra.dev"
+    faucet_url: "https://faucet.cedra.dev"
+  default:
+    network: Custom
+    private_key: ed25519-priv-0x79213adaf4658afa76ec41020679e478243a3651965937f05f0652b1f47dd568
+    public_key: ed25519-pub-0x3002389f732ed84c92eb120928b9d9a243b998228ddb72eab5dbeab94afbaa73
+    account: cf457e2e62739e7cc6d2b906acba3f17a708e0b98ed13518b221f79026dcd7b4
+    rest_url: "http://localhost:8080/"
+    faucet_url: "http://localhost:8011/"
+
